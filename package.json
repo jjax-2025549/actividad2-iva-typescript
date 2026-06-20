@@ -1,0 +1,19 @@
+{
+  "name": "actividad2-iva-subtotal-total",
+  "version": "1.0.0",
+  "description": "Calculo de subtotal, IVA y total con TypeScript - Actividad 2 Fundacion Kinal",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/main.ts",
+    "test": "ts-node src/test.ts"
+  },
+  "keywords": ["typescript", "iva", "subtotal", "total"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.12.7"
+  }
+}
